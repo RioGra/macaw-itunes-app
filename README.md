@@ -2,7 +2,21 @@
 
 A full-stack web application that allows users to search the iTunes Store and Apple Books for media content including music, podcasts, audiobooks, ebooks and more. Features a 30-second audio preview player and a personalised favourites list.
 
-## 🌟 Features
+
+## Live Demo
+
+https://macaw-client.onrender.com (may take a minute to load on first visit)
+
+
+![Search results with audio preview](screenshots/search-results.png)
+
+
+![Favourites drawer open over search results](screenshots/favourites-drawer.png)
+
+_Level 3 (final) Capstone Project, Full Stack Web Development Online Bootcamp, Imperial College London._
+
+
+##  Features
 
 - **iTunes Store search** - Search by keyword and media type
 - **Media Cards** - Results displayed with album artwork, artist name, title and release year
@@ -13,7 +27,7 @@ A full-stack web application that allows users to search the iTunes Store and Ap
 - **Accessible UI** - Lighthouse accessibility score 18/18
 - **Loading Skeleton** - Animated skeleton cards shown during API Calls
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 
@@ -32,7 +46,7 @@ A full-stack web application that allows users to search the iTunes Store and Ap
 - **dotenv** - Environment variable management
 - **CORS** - Cross-origin resource sharing
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -78,7 +92,7 @@ Use your own secret value. Do not commit the `.env` file to Git.
 
 6. Open browser at http://localhost:5173
 
-## 🧪 Testing
+##  Testing
 
 Unit tests written with **Vitest** and **React Testing Library**
 
@@ -123,14 +137,14 @@ A successful test run reports that all tests passed and finishes with exit code 
 - Accessibility testing with Chrome Lighthouse: 18/18
 - Cross-browser testing in Chrome and Safari
 
-## ⚠️ API NOTES
+##  API NOTES
 
 - Uses the iTunes Search API
 - Audio previews are 30-second samples - for promotional use only
 - Use of sound samples must be proximate to a store badge (included in player)
 - Some media types (e.g movies) may return limited results depending on iTunes store availability. The iTunes API returns 0 results for movies. This is an API limitation not a code issue.
 
-## 📖 Usage
+##  Usage
 
 Searching for Content
 
@@ -151,7 +165,7 @@ Favourites
 3. Remove items by clicking the X icon
 4. Favourites are saved on that browser and device, and persist between visits
 
-## 📂 Project Structure
+## Project Structure
 
 The main project folders are organised as follows:
 
@@ -196,15 +210,12 @@ itunes-app/
 |   |-- package.json
 ```
 
-## Wireframes
 
-Mobile and Desktop application wireframes are included in [wireframes.pdf](wireframes.pdf).
 
-## Live Demo
 
-https://macaw-client.onrender.com (may take a minute to load on first visit)
+## Design
 
-## 🎨 Design Philosophy
+### Design Philosophy
 
 App name - MACAW - Inspired by Hyacinth Macaw encountered during project planning
 
@@ -214,7 +225,11 @@ App name - MACAW - Inspired by Hyacinth Macaw encountered during project plannin
 - Glassmorphism effect on the favourites drawer
 - Neon blue glow on card hover
 
-## 🔐 Security
+ ### Wireframes
+
+Mobile and Desktop application wireframes are included in [wireframes.pdf](wireframes.pdf). 
+
+## Security
 
 - JWT tokens are issued by the server and expire after 1 hour
 - The client caches the token and refreshes it automatically before it expires
@@ -229,25 +244,25 @@ App name - MACAW - Inspired by Hyacinth Macaw encountered during project plannin
 - Chrome - recommended for development and testing
 - Safari - tested
 
-## 🔄 Improvements from Code Review Feedback
+## Improvements from Code Review Feedback
 
 Following feedback from my code reviewer, I made two improvements:
 
 - **Persistent favourites** - favourites are now saved in localStorage, so they remain after a page refresh or when the browser is reopened. Stored data is validated, so corrupt data can't crash the app.
 - **Improved JWT session handling** - the client now caches the token, refreshes it automatically before it expires, retries once if the server reports it expired, and shows a friendly "session expired" message if it can't be renewed.
 
-## 🚧 Future Enhancements
+## Future Enhancements
 
 - Favourites synced across devices with user accounts and a database
 - Full desktop split panel with playlist management
 - Search history
 
-## 👩‍💻 Author
+## Author
 
 Gráinne Riordan
 Full-Stack Capstone Project - 2026
 
-## 🙏🏻 Acknowledgements
+##  Acknowledgements
 
 - Apple iTunes Search API
 - HyperionDev Bootcamp for project guidance
