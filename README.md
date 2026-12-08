@@ -8,10 +8,12 @@ A full-stack web application that allows users to search the iTunes Store and Ap
 https://macaw-client.onrender.com (may take a minute to load on first visit)
 
 
-## Screenshots
+## Screenshot-search results
 
 ![Search results with audio preview](screenshots/search-results.png)
 
+
+## Screenshot-favourites drawer
 
 ![Favourites drawer open over search results](screenshots/favourites-drawer.png)
 
